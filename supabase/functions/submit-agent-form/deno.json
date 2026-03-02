@@ -1,0 +1,6 @@
+{
+  "name": "submit-agent-form",
+  "version": "1.0.0",
+  "description": "Edge function for public form submissions linked to agents"
+}
+

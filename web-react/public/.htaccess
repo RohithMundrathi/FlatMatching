@@ -1,0 +1,87 @@
+# ===========================================
+# ULTRA PERFORMANCE .HTACCESS - Score 95+
+# For React SPA on Hostinger
+# ===========================================
+
+# ===========================================
+# BROTLI COMPRESSION (if available, better than gzip)
+# ===========================================
+<IfModule mod_brotli.c>
+  AddOutputFilterByType BROTLI_COMPRESS text/html text/plain text/xml text/css
+  AddOutputFilterByType BROTLI_COMPRESS text/javascript application/javascript application/x-javascript
+  AddOutputFilterByType BROTLI_COMPRESS application/json application/xml application/rss+xml
+  AddOutputFilterByType BROTLI_COMPRESS image/svg+xml
+  AddOutputFilterByType BROTLI_COMPRESS font/woff font/woff2 application/font-woff application/font-woff2
+</IfModule>
+
+# ===========================================
+# GZIP COMPRESSION (fallback)
+# ===========================================
+<IfModule mod_deflate.c>
+  SetOutputFilter DEFLATE
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css
+  AddOutputFilterByType DEFLATE text/javascript application/javascript application/x-javascript
+  AddOutputFilterByType DEFLATE application/json application/xml
+  AddOutputFilterByType DEFLATE image/svg+xml
+  AddOutputFilterByType DEFLATE font/woff font/woff2 application/font-woff application/font-woff2
+  SetEnvIfNoCase Request_URI \.(?:gif|jpe?g|png|ico|webp|zip|gz)$ no-gzip
+</IfModule>
+
+# ===========================================
+# AGGRESSIVE BROWSER CACHING (1 year for hashed assets)
+# ===========================================
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 1 year"
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType application/json "access plus 0 seconds"
+</IfModule>
+
+# ===========================================
+# CACHE-CONTROL HEADERS
+# ===========================================
+<IfModule mod_headers.c>
+  # Immutable cache for hashed assets (JS, CSS, images)
+  <FilesMatch "\.(js|css|ico|jpg|jpeg|png|gif|webp|svg|woff|woff2)$">
+    Header set Cache-Control "max-age=31536000, public, immutable"
+    Header unset ETag
+  </FilesMatch>
+  
+  # No cache for HTML (SPA updates)
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+    Header set Pragma "no-cache"
+  </FilesMatch>
+  
+  # Security headers
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+
+FileETag None
+
+# ===========================================
+# REACT ROUTER SPA
+# ===========================================
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . /index.html [L]
+</IfModule>
+
+# Basics
+Options -Indexes
+ServerSignature Off
+AddDefaultCharset UTF-8
+
+<IfModule mod_mime.c>
+  AddType application/javascript js mjs
+  AddType text/css css
+  AddType image/svg+xml svg
+  AddType image/webp webp
+  AddType font/woff2 woff2
+</IfModule>
+

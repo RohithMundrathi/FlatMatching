@@ -1,0 +1,36 @@
+# .gitignore for Flutter projects
+# Dart/Pub related
+.dart_tool/
+.packages
+.pub/
+build/
+
+# Flutter related
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-versions
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-versions
+
+# IDEs and editors
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Others
+*.log
+
+# Generated files
+*.g.dart
+
+# Local environment
+.env
+.env.*

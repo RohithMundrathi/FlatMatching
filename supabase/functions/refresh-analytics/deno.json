@@ -1,0 +1,6 @@
+{
+  "name": "refresh-analytics",
+  "version": "1.0.0",
+  "description": "Edge function to refresh monthly analytics summary"
+}
+

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Flatmatching - Smart tenant-property matching" />
+    <meta name="theme-color" content="#4f46e5" />
+    <link rel="icon" href="/icon.svg" />
+    <title>Flatmatching</title>
+    
+    <!-- DNS prefetch and preconnect for faster API -->
+    <link rel="dns-prefetch" href="https://dnokmbhbrozqxizszxdc.supabase.co" />
+    <link rel="preconnect" href="https://dnokmbhbrozqxizszxdc.supabase.co" crossorigin />
+    
+    <!-- Critical inline CSS - ONLY what's needed for first paint -->
+    <style>
+      *{box-sizing:border-box;margin:0;padding:0}
+      html{font-family:system-ui,-apple-system,sans-serif;line-height:1.5;-webkit-text-size-adjust:100%}
+      body{background:#f8fafc;min-height:100vh}
+      #root{min-height:100vh}
+      .ld{min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#f8fafc 0%,#e2e8f0 100%)}
+      .sp{width:40px;height:40px;border:3px solid #e2e8f0;border-top-color:#4f46e5;border-radius:50%;animation:s .6s linear infinite}
+      @keyframes s{to{transform:rotate(360deg)}}
+    </style>
+  </head>
+  <body>
+    <!-- Optimized initial loader - shows instantly -->
+    <div id="root"><div class="ld"><div class="sp"></div></div></div>
+    
+    <!-- Main script with defer behavior (type=module is already deferred) -->
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

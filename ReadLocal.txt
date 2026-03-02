@@ -1,0 +1,23 @@
+| Email                   | Password    | Role  | Agent ID | City       |
+| ----------------------- | ----------- | ----- | -------- | ---------- |
+| admin@propertyagent.com | admin123    | admin | Agent 1  | All access |
+| rajesh.kumar@gmail.com  | password123 | agent | Agent 1  | Hyderabad  |
+| priya.sharma@gmail.com  | password123 | agent | Agent 2  | Bangalore  |
+| amit.patel@gmail.com    | password123 | agent | Agent 3  | Pune       |
+| sneha.reddy@gmail.com   | password123 | agent | Agent 4  | Mumbai     |
+
+
+
+In the setting page make it fully production and working working remove the notifications and privacy from the setting page and make the user 
+
+1. Check Subscription Status:
+SELECT * FROM vw_agent_subscription_status 
+WHERE agent_id = '11111111-1111-1111-1111-111111111111';
+
+2. Get Current Subscription Details:
+SELECT * FROM get_current_subscription('11111111-1111-1111-1111-111111111111');
+
+3. View Payment History:
+SELECT * FROM payment_history WHERE agent_id = '11111111-1111-1111-1111-111111111111' ORDER BY created_at DESC;
+
+4. 

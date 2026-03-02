@@ -1,0 +1,23 @@
+Analyzing flatmatching_flutter...
+
+  error - lib\presentation\pages\analytics_page.dart:100:85 - The getter 'emerald' isn't defined for the type 'Colors'. Try importing the library that defines 'emerald', correcting the name to the name of an existing getter, or defining a getter or field named 'emerald'. - undefined_getter
+  error - lib\presentation\pages\analytics_page.dart:134:87 - The getter 'slate' isn't defined for the type 'Colors'. Try importing the library that defines 'slate', correcting the name to the name of an existing getter, or defining a getter or field named 'slate'. - undefined_getter
+  error - lib\presentation\pages\analytics_page.dart:232:47 - The getter 'emerald' isn't defined for the type 'Colors'. Try importing the library that defines 'emerald', correcting the name to the name of an existing getter, or defining a getter or field named 'emerald'. - undefined_getter
+  error - lib\presentation\pages\analytics_page.dart:271:78 - The getter 'emerald' isn't defined for the type 'Colors'. Try importing the library that defines 'emerald', correcting the name to the name of an existing getter, or defining a getter or field named 'emerald'. - undefined_getter
+  error - lib\presentation\pages\leads_page.dart:30:73 - The getter 'emerald' isn't defined for the type 'Colors'. Try importing the library that defines 'emerald', correcting the name to the name of an existing getter, or defining a getter or field named 'emerald'. - undefined_getter
+  error - lib\presentation\pages\leads_page.dart:222:78 - The getter 'emerald' isn't defined for the type 'Colors'. Try importing the library that defines 'emerald', correcting the name to the name of an existing getter, or defining a getter or field named 'emerald'. - undefined_getter
+  error - lib\presentation\pages\leads_page.dart:313:64 - The getter 'emerald' isn't defined for the type 'Colors'. Try importing the library that defines 'emerald', correcting the name to the name of an existing getter, or defining a getter or field named 'emerald'. - undefined_getter
+  error - lib\presentation\pages\properties_page.dart:262:49 - The getter 'emerald' isn't defined for the type 'Colors'. Try importing the library that defines 'emerald', correcting the name to the name of an existing getter, or defining a getter or field named 'emerald'. - undefined_getter
+  error - lib\presentation\pages\properties_page.dart:265:81 - The getter 'emerald' isn't defined for the type 'Colors'. Try importing the library that defines 'emerald', correcting the name to the name of an existing getter, or defining a getter or field named 'emerald'. - undefined_getter
+  error - lib\presentation\pages\properties_page.dart:334:49 - The getter 'emerald' isn't defined for the type 'Colors'. Try importing the library that defines 'emerald', correcting the name to the name of an existing getter, or defining a getter or field named 'emerald'. - undefined_getter
+  error - lib\presentation\pages\properties_page.dart:337:116 - The getter 'emerald' isn't defined for the type 'Colors'. Try importing the library that defines 'emerald', correcting the name to the name of an existing getter, or defining a getter or field named 'emerald'. - undefined_getter
+  error - lib\presentation\routes\app_router.dart:62:50 - The name 'AnalyticsPage' isn't a class. Try correcting the name to match an existing class. - creation_with_non_type
+warning - lib\data\models\lead.dart:1:8 - Unused import: 'package:flutter/material.dart'. Try removing the import directive. - unused_import
+warning - lib\data\models\property.dart:1:8 - Unused import: 'package:flutter/material.dart'. Try removing the import directive. - unused_import
+warning - lib\presentation\pages\analytics_page.dart:14:9 - The value of the field '_currencyFormat' isn't used. Try removing the field, or using it. - unused_field
+warning - lib\presentation\pages\leads_page.dart:4:8 - Unused import: 'package:intl/intl.dart'. Try removing the import directive. - unused_import
+warning - lib\presentation\pages\leads_page.dart:19:8 - The value of the field '_isLoading' isn't used. Try removing the field, or using it. - unused_field
+   info - lib\presentation\pages\leads_page.dart:20:10 - The private field _searchTerm could be 'final'. Try making the field 'final'. - prefer_final_fields
+   info - lib\presentation\pages\properties_page.dart:227:9 - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+
+19 issues found.

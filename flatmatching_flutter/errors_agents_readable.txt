@@ -1,0 +1,16 @@
+Analyzing flatmatching_flutter...
+
+  error - lib\presentation\pages\agents_page.dart:166:21 - The named parameter 'maxWidth' isn't defined. Try correcting the name to an existing named parameter's name, or defining a named parameter with the name 'maxWidth'. - undefined_named_parameter
+  error - lib\presentation\pages\agents_page.dart:419:71 - The getter 'shade700' isn't defined for the type 'Color'. Try importing the library that defines 'shade700', correcting the name to the name of an existing getter, or defining a getter or field named 'shade700'. - undefined_getter
+  error - lib\presentation\pages\agents_page.dart:429:63 - The getter 'shade700' isn't defined for the type 'Color'. Try importing the library that defines 'shade700', correcting the name to the name of an existing getter, or defining a getter or field named 'shade700'. - undefined_getter
+warning - lib\data\models\lead.dart:1:8 - Unused import: 'package:flutter/material.dart'. Try removing the import directive. - unused_import
+warning - lib\data\models\property.dart:1:8 - Unused import: 'package:flutter/material.dart'. Try removing the import directive. - unused_import
+warning - lib\presentation\pages\agents_page.dart:4:8 - Unused import: 'package:intl/intl.dart'. Try removing the import directive. - unused_import
+warning - lib\presentation\pages\agents_page.dart:19:26 - The value of the field '_plans' isn't used. Try removing the field, or using it. - unused_field
+warning - lib\presentation\pages\analytics_page.dart:5:8 - Unused import: 'package:intl/intl.dart'. Try removing the import directive. - unused_import
+warning - lib\presentation\pages\leads_page.dart:19:8 - The value of the field '_isLoading' isn't used. Try removing the field, or using it. - unused_field
+warning - lib\presentation\pages\settings_page.dart:4:8 - Unused import: 'package:provider/provider.dart'. Try removing the import directive. - unused_import
+   info - lib\presentation\pages\leads_page.dart:20:10 - The private field _searchTerm could be 'final'. Try making the field 'final'. - prefer_final_fields
+   info - lib\presentation\pages\properties_page.dart:227:9 - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+
+12 issues found.

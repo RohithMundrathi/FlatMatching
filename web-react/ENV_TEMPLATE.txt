@@ -1,0 +1,18 @@
+# Supabase Configuration Template
+# Copy this file to .env and fill in your actual values
+
+# Your Supabase project URL
+# Find this in Supabase Dashboard > Settings > API
+VITE_SUPABASE_URL=https://your-project-id.supabase.co
+
+# Your Supabase anonymous/public key
+# Find this in Supabase Dashboard > Settings > API
+# SECURITY NOTE: The anon key is SAFE to expose in frontend code.
+# It's protected by RLS (Row Level Security) policies.
+# See SUPABASE_KEY_SECURITY.md for details.
+VITE_SUPABASE_ANON_KEY=your-anon-key-here
+
+# Example:
+# VITE_SUPABASE_URL=https://abcdefghijklmnop.supabase.co
+# VITE_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFiY2RlZmdoaWprbG1ub3AiLCJyb2xlIjoiYW5vbiIsImlhdCI6MTYzMDAwMDAwMCwiZXhwIjoxOTQ1NTc2MDAwfQ.example
+

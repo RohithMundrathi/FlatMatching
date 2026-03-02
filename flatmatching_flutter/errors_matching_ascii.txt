@@ -1,0 +1,22 @@
+Analyzing flatmatching_flutter...
+
+  error - lib\presentation\pages\dashboard_page.dart:108:29 - The method '_DashboardMatchDetailSheet' isn't defined for the type '_DashboardPageState'. Try correcting the name to the name of an existing method, or defining a method named '_DashboardMatchDetailSheet'. - undefined_method
+  error - lib\presentation\pages\dashboard_page.dart:389:36 - The getter 'emerald' isn't defined for the type 'Colors'. Try importing the library that defines 'emerald', correcting the name to the name of an existing getter, or defining a getter or field named 'emerald'. - undefined_getter
+  error - lib\presentation\pages\leads_page.dart:48:9 - Undefined name '_isLoading'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - lib\presentation\pages\leads_page.dart:48:9 - Undefined name '_isLoading'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - lib\presentation\pages\matching_page.dart:82:36 - The getter 'emerald' isn't defined for the type 'Colors'. Try importing the library that defines 'emerald', correcting the name to the name of an existing getter, or defining a getter or field named 'emerald'. - undefined_getter
+  error - lib\presentation\pages\matching_page.dart:82:36 - The getter 'emerald' isn't defined for the type 'Colors'. Try importing the library that defines 'emerald', correcting the name to the name of an existing getter, or defining a getter or field named 'emerald'. - undefined_getter
+  error - lib\presentation\pages\matching_page.dart:253:80 - The getter 'slate' isn't defined for the type 'Colors'. Try importing the library that defines 'slate', correcting the name to the name of an existing getter, or defining a getter or field named 'slate'. - undefined_getter
+  error - lib\presentation\pages\matching_page.dart:253:80 - The getter 'slate' isn't defined for the type 'Colors'. Try importing the library that defines 'slate', correcting the name to the name of an existing getter, or defining a getter or field named 'slate'. - undefined_getter
+  error - lib\presentation\pages\matching_page.dart:261:92 - The getter 'slate' isn't defined for the type 'Colors'. Try importing the library that defines 'slate', correcting the name to the name of an existing getter, or defining a getter or field named 'slate'. - undefined_getter
+  error - lib\presentation\pages\matching_page.dart:261:92 - The getter 'slate' isn't defined for the type 'Colors'. Try importing the library that defines 'slate', correcting the name to the name of an existing getter, or defining a getter or field named 'slate'. - undefined_getter
+  error - lib\presentation\pages\matching_page.dart:305:36 - The getter 'emerald' isn't defined for the type 'Colors'. Try importing the library that defines 'emerald', correcting the name to the name of an existing getter, or defining a getter or field named 'emerald'. - undefined_getter
+  error - lib\presentation\pages\matching_page.dart:305:36 - The getter 'emerald' isn't defined for the type 'Colors'. Try importing the library that defines 'emerald', correcting the name to the name of an existing getter, or defining a getter or field named 'emerald'. - undefined_getter
+warning - lib\presentation\pages\agents_page.dart:36:13 - The value of the local variable 'plansResponse' isn't used. Try removing the variable or using it. - unused_local_variable
+warning - lib\presentation\pages\agents_page.dart:36:13 - The value of the local variable 'plansResponse' isn't used. Try removing the variable or using it. - unused_local_variable
+warning - lib\presentation\pages\dashboard_page.dart:4:8 - Unused import: 'package:intl/intl.dart'. Try removing the import directive. - unused_import
+warning - lib\presentation\pages\dashboard_page.dart:5:8 - Unused import: 'package:url_launcher/url_launcher.dart'. Try removing the import directive. - unused_import
+warning - lib\presentation\pages\dashboard_page.dart:7:8 - Unused import: 'matching_page.dart'. Try removing the import directive. - unused_import
+warning - lib\presentation\pages\dashboard_page.dart:7:8 - Unused import: 'matching_page.dart'. Try removing the import directive. - unused_import
+
+18 issues found.

@@ -1,0 +1,40 @@
+﻿Analyzing flatmatching_flutter...
+
+  error - lib\presentation\pages\login_page.dart:121:21 - The named parameter 'maxConstraints' isn't defined. Try correcting the name to an existing named parameter's name, or defining a named parameter with the name 'maxConstraints'. - undefined_named_parameter
+  error - lib\presentation\widgets\header.dart:29:14 - Couldn't infer type parameter 'E'.
+          
+          Tried to infer 'StatefulWidget' for 'E' which doesn't work:
+            Return type declared as 'List<E>'
+                        used where  'List<PopupMenuEntry<_>>' is required.
+          The type 'StatefulWidget' was inferred from:
+            Parameter 'element' declared as     'E'
+                                but argument is 'PopupMenuItem<dynamic>'.
+            Parameter 'element' declared as     'E'
+                                but argument is 'PopupMenuDivider'.
+          
+          Consider passing explicit type argument(s) to the generic.
+          
+           - could_not_infer
+  error - lib\presentation\widgets\header.dart:29:14 - The argument type 'List<StatefulWidget>' can't be assigned to the parameter type 'List<PopupMenuEntry<dynamic>>'.  - argument_type_not_assignable
+   info - lib\presentation\pages\dashboard_page.dart:72:28 - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check. - use_build_context_synchronously
+   info - lib\presentation\pages\dashboard_page.dart:198:63 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\presentation\pages\dashboard_page.dart:289:63 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\presentation\pages\dashboard_page.dart:298:46 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\presentation\pages\dashboard_page.dart:330:51 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\presentation\pages\login_page.dart:69:30 - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check. - use_build_context_synchronously
+   info - lib\presentation\pages\login_page.dart:104:37 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\presentation\pages\login_page.dart:106:49 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\presentation\pages\login_page.dart:124:43 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\presentation\pages\login_page.dart:126:62 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\presentation\pages\login_page.dart:129:47 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\presentation\pages\login_page.dart:144:53 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\presentation\pages\login_page.dart:146:72 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\presentation\pages\login_page.dart:177:53 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\presentation\pages\login_page.dart:180:74 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\presentation\pages\login_page.dart:200:53 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\presentation\pages\login_page.dart:207:74 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\presentation\routes\app_router.dart:41:30 - The 'child' argument should be last in widget constructor invocations. Try moving the argument to the end of the argument list. - sort_child_properties_last
+   info - lib\presentation\widgets\sidebar.dart:65:57 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\presentation\widgets\sidebar.dart:120:61 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+
+23 issues found.
