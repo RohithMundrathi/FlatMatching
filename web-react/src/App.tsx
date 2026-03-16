@@ -18,6 +18,7 @@ const AnalyticsPage = lazy(() => import('@/pages/AnalyticsPage').then(m => ({ de
 const AgentsPage = lazy(() => import('@/pages/AgentsPage').then(m => ({ default: m.AgentsPage })))
 const SettingsPage = lazy(() => import('@/pages/SettingsPage').then(m => ({ default: m.SettingsPage })))
 const DealsPage = lazy(() => import('@/pages/DealsPage').then(m => ({ default: m.DealsPage })))
+const ChatBotTester = lazy(() => import('@/pages/ChatBotTester').then(m => ({ default: m.ChatBotTester })))
 
 // Public form pages (no auth required)
 const PublicOwnerForm = lazy(() => import('@/pages/PublicOwnerForm').then(m => ({ default: m.PublicOwnerForm })))
@@ -67,6 +68,7 @@ function App() {
                 <Route path="/agents" element={<ProtectedRoute requireAdmin={true}><AgentsPage /></ProtectedRoute>} />
                 <Route path="/settings" element={<ProtectedRoute><SettingsPage /></ProtectedRoute>} />
                 <Route path="/deals" element={<ProtectedRoute><DealsPage /></ProtectedRoute>} />
+                <Route path="/bot-tester" element={<ProtectedRoute><ChatBotTester /></ProtectedRoute>} />
 
                 {/* Fallback */}
                 <Route path="*" element={<Navigate to="/" replace />} />

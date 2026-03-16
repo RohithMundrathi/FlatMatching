@@ -19,7 +19,18 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files
-.env*
+.env
+.env.*
+!.env.example
+
+# PHP
+/whatsapp-bot/vendor/
+/whatsapp-bot/sessions/
+/whatsapp-bot/whatsappbot.zip
+composer.lock
+composer.phar
+.phpunit.result.cache
+*.php.bak
 
 # vercel
 .vercel

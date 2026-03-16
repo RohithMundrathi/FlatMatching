@@ -1,0 +1,18 @@
+{
+    "name": "flatmatching/whatsapp-rag-bot",
+    "description": "WhatsApp Real Estate RAG Bot — PHP webhook with Supabase vector search",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "guzzlehttp/guzzle": "^7.8",
+        "vlucas/phpdotenv": "^5.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "FlatMatching\\WhatsAppBot\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
